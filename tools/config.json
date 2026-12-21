@@ -1,0 +1,33 @@
+{
+ "n": 3775,
+ "name": "Deadlines & Countdowns Cycle Planner",
+ "function": "plans cycles over countdown spans from your own span and cycle length: full cycles, total with buffer, end day-of-year and weeks (no live calendar sync)",
+ "palette": "#f97316",
+ "layout": "orbit",
+ "port": 37750,
+ "defaults": [
+  90.0,
+  7.0,
+  3.0,
+  15.0
+ ],
+ "result": [
+  12.86,
+  93.0,
+  108.0,
+  13.29
+ ],
+ "inputs": [
+  "Span (days, your number)",
+  "Cycle length (days)",
+  "Buffer (days)",
+  "Start day-of-year (1-366)"
+ ],
+ "outputs": [
+  "Full cycles in span",
+  "Total with buffer (days)",
+  "End day-of-year (count)",
+  "Total weeks"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 16 #f9731682 16 90 38 90 62 L98 84 H22 L30 62 #f9731630 38 38 16 60 16Z\" fill=\"#f97316\"/><circle cx=\"60\" cy=\"98\" r=\"9\" fill=\"#f97316\"/></svg>"
+}
